@@ -25,5 +25,3 @@ Stop an Azure VM via Azure REST API and au2mator - Self Service Portal
 Feel free to add more Features and find/fix Bugs
 
 <a href="https://au2mator.com/?utm_source=github&utm_medium=social&utm_campaign=AZURE_StopVM&utm_content=Readme" target="_blank">www.au2mator.com</a>
-
-# Other Ressources
